@@ -1,0 +1,16 @@
+menu "Alcyone Telegram"
+
+config TELEGRAM_API_ID
+    int "Telegram API ID"
+    default 0
+    help
+        Obtain this value for your own application at https://my.telegram.org.
+
+config TELEGRAM_API_HASH
+    string "Telegram API hash"
+    default ""
+    help
+        Obtain this value for your own application at https://my.telegram.org.
+        It is deliberately not stored in source code.
+
+endmenu

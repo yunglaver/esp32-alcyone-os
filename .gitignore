@@ -1,0 +1,20 @@
+# ESP-IDF build output and generated project configuration
+/build/
+/cmake-build-*/
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.*.old
+
+# IDE and operating-system files
+/.idea/
+/.vscode/
+.DS_Store
+*.swp
+*~
+
+# Logs, temporary flash output and crash dumps
+*.log
+*.elf
+*.map
+*.bin
+core.*
